@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"6f91dce9a33b13a1","type":"text","text":"[[Sturingaurd.canvas]]\n#NPC ","x":-500,"y":-280,"width":250,"height":60},
+		{"id":"307ee1294ebc423c","x":-210,"y":-138,"width":190,"height":58,"type":"text","text":"Back to life."}
+	],
+	"edges":[]
+}
